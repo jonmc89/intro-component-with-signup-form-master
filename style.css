@@ -9,7 +9,7 @@
 :root {
   --white: #fff;
   --black: #000;
-  --grey-900: #3d3b48;
+  --grey-900: rgb(61, 59, 72);
   --grey-200: #dedede;
   --purple-700: #5e64a4;
   --purple-400: #a6a1cf;
@@ -22,5 +22,98 @@
 /* Main Styles */
 
 body {
+  background-image: url(./images/bg-intro-mobile.png);
+  background-color: var(--red-400);
+  padding: 4rem 1.5rem;
   font-family: 'Poppins', sans-serif;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.main-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  color: var(--white);
+  text-align: center;
+
+  h1 {
+    width: 15ch;
+    font-weight: 700;
+    font-size: 1.75rem;
+    line-height: 130%;
+    letter-spacing: -0.3px;
+  }
+
+  p {
+    width: 40ch;
+    font-weight: 400;
+    line-height: 165%;
+  }
+}
+
+.cta-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.cta-container {
+  box-shadow: 0 0.4rem 0.2rem rgba(61, 59, 72, 0.5);
+  border-radius: 0.625rem;
+  background-color: var(--purple-700);
+  padding: 1rem 6rem;
+  text-align: center;
+
+  p {
+    color: var(--white);
+    line-height: 170%;
+  }
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: 0 0.4rem 0.2rem rgba(61, 59, 72, 0.5);
+  border-radius: 0.625rem;
+  background-color: var(--white);
+  padding: 1.5rem;
+}
+
+input,
+button {
+  border: 1px solid var(--grey-200);
+  border-radius: 0.3125rem;
+  padding: 1rem 1.5rem;
+  width: 100%;
+}
+
+button {
+  transition: background-color 0.2s ease-in-out;
+  cursor: pointer;
+  background-color: var(--green-400);
+  color: var(--white);
+}
+
+button:hover {
+  background-color: var(--green-300);
+}
+
+.terms-and-conditions {
+  width: 35ch;
+  color: var(--grey-200);
+  font-size: 0.6875rem;
+  line-height: 160%;
+  text-align: center;
+}
+
+.terms {
+  color: var(--red-400);
 }
