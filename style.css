@@ -1,0 +1,26 @@
+/* Global Styles */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --white: #fff;
+  --black: #000;
+  --grey-900: #3d3b48;
+  --grey-200: #dedede;
+  --purple-700: #5e64a4;
+  --purple-400: #a6a1cf;
+  --purple-350: #bab7d4;
+  --green-400: #38cc8b;
+  --green-300: #77e2b3;
+  --red-400: #ff7979;
+}
+
+/* Main Styles */
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
